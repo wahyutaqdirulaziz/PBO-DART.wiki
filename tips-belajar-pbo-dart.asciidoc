@@ -5,13 +5,13 @@ repo ini untuk documentasi saya selama saya mempelajari pbo dart
 untuk teman2 yang mau mengikuti teknik belajar saya mungkin bisa di terapkan ato di praktikan
 
 untuk day 1
-- video pbo dart 00
+- 00
 - 01
 - 02
 - 03
 - 04
 - 05
-- janga lupa di praktekan 
+
 
 untuk day 2
 
